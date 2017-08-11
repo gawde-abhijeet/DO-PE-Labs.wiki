@@ -1,5 +1,3 @@
-# DevOps Performance Engineering Labs
-
 ### Understand how DevOps can blend with the Performance Engineering aspects.
 
 #### Introducing Continuous Performance Engineering
